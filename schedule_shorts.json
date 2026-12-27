@@ -2,26 +2,6 @@
   "last": "2026-11-11T01:00:00+00:00",
   "uploads": [
     {
-      "video_id": "Me3m4YsLFiI",
-      "ref": "Psalm 56:3",
-      "publish_at": "2026-11-08T01:00:00.000Z"
-    },
-    {
-      "video_id": "GtNjg_sJVCU",
-      "ref": "Psalm 51:10",
-      "publish_at": "2026-11-07T14:00:00.000Z"
-    },
-    {
-      "video_id": "NIMvW9jOHMk",
-      "ref": "Psalm 147:3",
-      "publish_at": "2026-11-07T18:00:00.000Z"
-    },
-    {
-      "video_id": "I3AI3EEyc6I",
-      "ref": "Psalm 119:105",
-      "publish_at": "2026-11-07T22:00:00.000Z"
-    },
-    {
       "video_id": "yDnn4pZA_HQ",
       "ref": "Psalm 19:14",
       "publish_at": "2026-11-08T01:00:00.000Z"
@@ -1000,6 +980,26 @@
       "video_id": "LmrcEaHfk0w",
       "ref": "Psalm 19:14",
       "publish_at": "2026-12-27T01:00:00.000Z"
+    },
+    {
+      "video_id": "cCedCuo29vs",
+      "ref": "Psalm 27:1",
+      "publish_at": "2026-12-27T14:00:00.000Z"
+    },
+    {
+      "video_id": "GzvFHLZl6B4",
+      "ref": "Psalm 147:3",
+      "publish_at": "2026-12-27T18:00:00.000Z"
+    },
+    {
+      "video_id": "clKy1INYc8k",
+      "ref": "Psalm 37:4",
+      "publish_at": "2026-12-27T22:00:00.000Z"
+    },
+    {
+      "video_id": "m9aIsh8Bw-A",
+      "ref": "Psalm 56:3",
+      "publish_at": "2026-12-28T01:00:00.000Z"
     }
   ]
 }
